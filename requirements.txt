@@ -6,3 +6,5 @@ pandas
 scikit-learn
 pypdf
 python-docx
+seaborn
+plotly
